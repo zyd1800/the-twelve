@@ -1,0 +1,51 @@
+{
+  "aspectRatio": "2:1",
+  "materialPreset": "metal",
+  "colorPreset": "silver",
+  "effectColor": "#ffffff",
+  "params": {
+    "shrinkSpeed": 0.58,
+    "dissolveScale": 2.0,
+    "dissolveAmount": 0.7,
+    "swirlStrength": 0.05,
+    "swirlScale": 1.5,
+    "swirlSpeed": 1.35,
+    "grainAmount": 0.3,
+    "grainScale": 13.5,
+    "brushSize": 0.085,
+    "brushSoftness": 0.16,
+    "distortShape": 1,
+    "noiseScale": 8,
+    "noiseSpeed": 0.5,
+    "ambient": 0.04,
+    "revealAmbient": 0.15,
+    "direction": 135,
+    "intensity": 0.8,
+    "specular": 1.5,
+    "radius": 0.55,
+    "metallic": 1.0,
+    "lightColor": "#ffffff",
+    "followCursor": true,
+    "sweepAmount": 0.8,
+    "cloudScale": 0.5,
+    "edgeSoftness": 0.25,
+    "introDuration": 4.7,
+    "topperOpacity": 0.85,
+    "topperContrast": 1
+  },
+  "introDirection": "bottom",
+  "imageVisible": {
+    "base": true,
+    "normal": true,
+    "topper": true,
+    "revealMask": true,
+    "cloudMask": true
+  },
+  "imageDataURLs": {
+    "base": "blob:https://athens.superopc.app/04726ccc-69ef-4611-b7c7-1d461efc845f",
+    "normal": "blob:https://athens.superopc.app/3433b94a-dfe6-4117-b901-a4997add1570",
+    "topper": null,
+    "revealMask": "blob:https://athens.superopc.app/3954b3dc-99cf-4537-961e-edd02cd62782",
+    "cloudMask": null
+  }
+}
